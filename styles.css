@@ -279,7 +279,6 @@ h1, h2, h3 { margin: 0; letter-spacing: -0.02em; line-height: 1.08; font-weight:
 .card__more { margin-top: auto; padding-top: 14px; font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; color: var(--ink); }
 .card__more .arrow { display: inline-block; transition: transform 0.2s; }
 .card:hover .card__more .arrow { transform: translateX(4px); }
-.cards--3 { grid-template-columns: repeat(3, 1fr); }
 .work__group { margin-top: clamp(64px, 9vw, 112px); }
 
 /* project page */

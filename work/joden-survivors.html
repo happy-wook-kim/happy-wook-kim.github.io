@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JODEN 서바이벌 — 생존 액션 게임 · 김진욱 포트폴리오</title>
+  <meta name="description" content="JODEN 챔피언으로 몰려오는 해골 군단을 쓸어버리는 브라우저 생존 액션 게임. PixiJS(WebGL)로 적 1,000마리를 그리는 개인 프로젝트." />
+  <meta property="og:title" content="JODEN 서바이벌 — 생존 액션 게임 · 김진욱" />
+  <meta property="og:description" content="JODEN 챔피언으로 몰려오는 해골 군단을 쓸어버리는 생존 액션 게임." />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@latest/dist/web/variable/pretendardvariable.min.css" />
+  <link rel="stylesheet" href="/styles.css?v=16" />
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="/">김진욱 <small>Developer</small></a>
+      <a class="nav__cta" href="/#contact">연락하기</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section work-page">
+      <div class="wrap">
+        <a class="backlink" href="/#work">← 프로젝트 목록</a>
+        <p class="eyebrow" style="margin-top:18px">Case study · 개인 프로젝트</p>
+        <div class="work__head reveal">
+          <div>
+            <h2 class="work__title">JODEN 서바이벌 — 생존 액션 게임</h2>
+            <p class="work__oneliner">JODEN 챔피언으로 해골 군단을 쓸어버리며 10분을 버티는 게임</p>
+            <dl class="spec">
+              <div class="spec__row"><dt class="spec__k">역할</dt><dd class="spec__v">기획 · 설계 · 개발</dd></div>
+              <div class="spec__row"><dt class="spec__k">유형</dt><dd class="spec__v">웹 싱글플레이 게임</dd></div>
+              <div class="spec__row"><dt class="spec__k">스택</dt><dd class="spec__v">TypeScript · PixiJS 8 (WebGL) · React 19 · Vite</dd></div>
+              <div class="spec__row"><dt class="spec__k">구성</dt><dd class="spec__v">챔피언 15 · 무기 19 · 진화 17 · 보조템 12</dd></div>
+              <div class="spec__row"><dt class="spec__k">테스트</dt><dd class="spec__v">660여 개 (Vitest)</dd></div>
+            </dl>
+          </div>
+          <figure class="frame work__hero">
+            <div class="frame__bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="frame__url">JODEN 서바이벌</span>
+            </div>
+            <img src="/assets/img/card_joden-survivors.jpg" alt="해골 무리에 둘러싸인 모르빈" />
+          </figure>
+          <p class="work__overview">
+            MOBA 게임 JODEN의 챔피언과 스킬 연출을 가져와 만든 뱀서라이크 게임입니다.
+            움직이기만 하면 무기가 자동으로 나가고, 레벨업마다 카드 3장 중 하나를 골라 무기와 보조템을 쌓습니다.
+            한 판은 10분이고, 2분마다 정예가, 10분에 해골 왕이 나옵니다.
+          </p>
+        </div>
+
+        <p class="eyebrow work__eyebrow">Highlights</p>
+        <div class="deliver__grid reveal">
+          <div class="deliver__cell">
+            <span class="deliver__no">RENDERING</span>
+            <h3>적 1,000마리, 60fps</h3>
+            <p>PixiJS(WebGL)로 스프라이트를 한 번에 그리고, 충돌은 공간 격자로 찾습니다. 살아 있는 적 1,000마리에 이펙트가 겹쳐도 60fps를 지킵니다.</p>
+          </div>
+          <div class="deliver__cell">
+            <span class="deliver__no">SIMULATION</span>
+            <h3>화면과 분리된 게임 규칙</h3>
+            <p>게임 규칙은 그리는 코드와 떨어진 순수 TypeScript로, 60Hz 고정 틱으로 돕니다. 진화 무기가 원래 무기보다 늘 더 많이 잡는지도 테스트로 지킵니다.</p>
+          </div>
+          <div class="deliver__cell">
+            <span class="deliver__no">EVOLUTION</span>
+            <h3>무기 진화 17종</h3>
+            <p>무기를 8레벨까지 올리고 짝 보조템을 갖춘 채 정예 상자를 열면 진화하고, 챔피언 무기는 그 챔피언의 궁극기가 됩니다. 다른 챔피언의 무기도 카드로 나옵니다.</p>
+          </div>
+          <div class="deliver__cell">
+            <span class="deliver__no">PROGRESSION</span>
+            <h3>해금과 영구 강화</h3>
+            <p>조건을 채우면 챔피언·보조템·진화가 하나씩 열리고, 골드로 능력치를 영구히 올립니다. 세이브는 AES-GCM으로 암호화해, 개발자 도구에서 값을 고치면 위조로 잡아냅니다.</p>
+          </div>
+        </div>
+
+        <p class="eyebrow work__eyebrow">Screens</p>
+        <figure class="frame reveal work__lead">
+          <div class="frame__bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="frame__url">JODEN 서바이벌</span>
+          </div>
+          <video src="/assets/video/survivors_play.mp4" poster="/assets/img/survivors_play_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="해골 무리와 해골 왕 등장 플레이 영상"></video>
+        </figure>
+        <p class="gallery__cap">10분 직전 해골 무리와 해골 왕 등장</p>
+
+        <div class="gallery reveal">
+          <div class="g-half">
+            <div class="frame">
+              <div class="frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="frame__url">레벨업</span></div>
+              <img src="/assets/img/survivors_levelup.jpg" alt="레벨업 카드 3장, 견습 마법서 카드에 진화 표시" />
+            </div>
+            <p class="gallery__cap">레벨업 — 카드 3장, 진화 조합이면 표시</p>
+          </div>
+          <div class="g-half">
+            <div class="frame">
+              <div class="frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="frame__url">해골 왕</span></div>
+              <img src="/assets/img/survivors_boss.jpg" alt="최종 보스 해골 왕과의 결투" />
+            </div>
+            <p class="gallery__cap">해골 왕 — 휩쓸기·돌진·뼈의 비·소환, 체력 절반에서 격노</p>
+          </div>
+        </div>
+
+        <div class="gallery reveal">
+          <div class="g-half">
+            <div class="frame">
+              <div class="frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="frame__url">챔피언</span></div>
+              <img src="/assets/img/survivors_select.jpg" alt="챔피언 15명 선택 화면, 잠긴 챔피언은 실루엣" />
+            </div>
+            <p class="gallery__cap">챔피언 선택 — 15명, 조건을 채우면 해금</p>
+          </div>
+          <div class="g-half">
+            <div class="frame">
+              <div class="frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="frame__url">강화</span></div>
+              <img src="/assets/img/survivors_shop.jpg" alt="골드로 능력치를 올리는 강화 상점" />
+            </div>
+            <p class="gallery__cap">강화 — 능력치마다 5단계 × 5티어</p>
+          </div>
+        </div>
+
+        <p class="work__note">그림은 LPC(CC-BY-SA 3.0·OGA-BY 3.0 등), 아이콘은 game-icons.net(CC-BY 3.0), 이펙트는 CC0 팩, 폰트는 Galmuri(OFL)입니다.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--sunken contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow" style="justify-content:center">Contact</p>
+        <h2>만들 것이 있으신가요?</h2>
+        <p>홈페이지·랜딩 페이지·웹앱, 개발부터 배포·운영까지 맡겨 주세요.</p>
+        <a class="btn" href="mailto:catdog6210@gmail.com">이메일 보내기 <span class="arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 김진욱 — Developer</span>
+      <span>Hand-coded</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        els.forEach(function (el) { el.classList.add("in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
